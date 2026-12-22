@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "mind" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Brian Lynch, Ph.D."
 title_separator          : "-"
 name                     : &name "Brian Lynch"
@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "Brian Lynch, Ph.D."
   pronouns         : # example: "she/her"  
-  bio              : "Technical Leadership. Scientific Depth. Strategic Execution."
+  bio              : "Program manager, physicist, and software developer."
   location         : "Huntsville, AL"
   employer         : #""
   uri              : # URL
@@ -66,7 +66,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "brianl85"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username

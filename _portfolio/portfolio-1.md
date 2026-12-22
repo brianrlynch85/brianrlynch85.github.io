@@ -1,7 +1,9 @@
 ---
-title: "Portfolio item number 1"
-excerpt: "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
+title: "Magnetized Plasma Research Lab"
+excerpt: "Department of Energy collaborative facility for strongly magnetized, low-temperature and dusty plasma research."
 collection: portfolio
 ---
 
-This is an item in your portfolio. It can be have images or nice text. If you name the file .md, it will be parsed as markdown. If you name the file .html, it will be parsed as HTML. 
+The Magnetized Plasma Research Laboratory (MPRL) is a Department of Energy - Office of Fusion Energy Sciences collaborative user facility at Auburn University.
+
+From an empty high bay, I helped assemble and establish the experimental device, maintained vacuum and cryogenic systems, developed laser and electro-optical diagnostics, and created C/C++ particle-tracking software for real-time measurements. The research investigated dust-grain dynamics in strongly magnetized plasmas and supported work funded by the Department of Energy, National Science Foundation, and NASA.
