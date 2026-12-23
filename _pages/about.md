@@ -1,25 +1,18 @@
 ---
 permalink: /
-title: "Brian Lynch, Ph.D."
+title: "Introduction"
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I am a program manager, physicist, and software developer based in Huntsville, Alabama.
+I'm a physicist by education and a technology and program leader by profession. My career has taken me from academic research to commercial technology development, defense technology strategy, and large-scale national security programs.
 
-My work spans technical execution and program leadership across space, missile defense, hypersonic, directed-energy, radar, and software programs. I lead cross-functional teams to resolve difficult engineering challenges, connect scientific analysis with fieldable systems, and build trusted relationships with government and industry partners.
+I've spent much of that time working at the intersection of science, engineering, and acquisition — helping turn complex technical ideas into practical capabilities. I enjoy solving difficult problems, bringing technical and organizational perspectives together, and figuring out how to move promising technologies from the lab into the real world.
 
-Technical focus
+This site is a collection of my professional experience, technical interests, and projects.
+
+Current Work
 ======
-- Multiphysics and hypersonic phenomenology modeling
-- Algorithm prototyping and computational physics
-- Software development for C++, Python, Fortran, MATLAB, C#, and .NET
-- Radar/RF and EO/IR propagation, detection, and tracking
-- Plasma physics, electromagnetics, and nonlinear magnetics
-- Program management, technical leadership, proposals, and business capture
-
-Current work
-======
-As Deputy Program Manager for SDA's Tranche 3 Tracking Layer, I support the development of a proliferated space architecture delivering global missile-threat indications, warning, tracking, targeting, and tactical data products.
+I support the Space Development Agency as Deputy Program Manager of the Tracking Layer Tranche 3 (TRKT3) program. TRKT3 is a $3B+ program building a 70+ satellite constellation providing global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems. This capability encompasses space-based sensing, as well as algorithms, novel processing schemes, data fusion across sensors and orbital regimes, and tactical data products able to be delivered to the appropriate user.

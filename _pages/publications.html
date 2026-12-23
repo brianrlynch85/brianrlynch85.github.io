@@ -5,9 +5,59 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<section aria-labelledby="scholar-metrics-title">
+  <h2 id="scholar-metrics-title">Google Scholar Metrics</h2>
+  <hr />
+  <ul>
+    <li><strong>h-index:</strong> {{ site.data.citation_history.metrics.all.h_index }}</li>
+    <li><strong>i10-index:</strong> {{ site.data.citation_history.metrics.all.i10_index }}</li>
+  </ul>
+</section>
+
+<figure class="citation-history">
+  <figcaption><strong>Citations by year</strong> <span>(Google Scholar, retrieved {{ site.data.citation_history.retrieved | date: "%B %-d, %Y" }})</span></figcaption>
+  <svg viewBox="0 0 960 390" role="img" aria-labelledby="citation-chart-title citation-chart-desc" style="width: 100%; height: auto;">
+    <title id="citation-chart-title">Google Scholar citations by year</title>
+    <desc id="citation-chart-desc">Annual citation counts from 2009, the first year cited, through 2026.</desc>
+    <g fill="none" stroke="currentColor" stroke-opacity="0.2">
+      <line x1="76" y1="310" x2="923" y2="310" />
+      <line x1="76" y1="256" x2="923" y2="256" />
+      <line x1="76" y1="202" x2="923" y2="202" />
+      <line x1="76" y1="148" x2="923" y2="148" />
+      <line x1="76" y1="94" x2="923" y2="94" />
+      <line x1="76" y1="40" x2="923" y2="40" />
+    </g>
+    <g fill="currentColor" font-size="12">
+      <text x="66" y="314" text-anchor="end">0</text>
+      <text x="66" y="260" text-anchor="end">10</text>
+      <text x="66" y="206" text-anchor="end">20</text>
+      <text x="66" y="152" text-anchor="end">30</text>
+      <text x="66" y="98" text-anchor="end">40</text>
+      <text x="66" y="44" text-anchor="end">50</text>
+      <text x="500" y="380" text-anchor="middle" font-size="14">Year</text>
+      <text transform="translate(18 175) rotate(-90)" text-anchor="middle" font-size="14"># Citations</text>
+    </g>
+    <g fill="#4f81bd">
+      {% for point in site.data.citation_history.years %}
+        {% assign index = forloop.index0 | times: 47 %}
+        {% assign x = index | plus: 85 %}
+        {% assign bar_height = point.citations | times: 5.4 %}
+        {% assign y = 310 | minus: bar_height %}
+        <rect x="{{ x }}" y="{{ y }}" width="29" height="{{ bar_height }}" rx="2">
+          <title>{{ point.year }}: {{ point.citations }} citations</title>
+        </rect>
+      {% endfor %}
+    </g>
+    <g fill="currentColor" font-size="10">
+      {% for point in site.data.citation_history.years %}
+        {% assign index = forloop.index0 | times: 47 %}
+        {% assign x = index | plus: 99 %}
+        <text x="{{ x }}" y="330" text-anchor="middle">{{ point.year }}</text>
+      {% endfor %}
+    </g>
+  </svg>
+  <p class="citation-history__source">Source: <a href="{{ site.data.citation_history.source }}">Google Scholar</a>.</p>
+</figure>
 
 {% include base_path %}
 

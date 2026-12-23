@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "CV"
+title: ""
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -9,65 +9,36 @@ redirect_from:
 
 {% include base_path %}
 
+Work Experience
+======
+* **June 2026-present: Space Development Agency - Tracking Layer Tranche 3 - Deputy Program Manager**  
+  The Space Development Agency (SDA) quickly delivers needed space-based capabilities to the joint warfighter to support terrestrial missions through development, fielding, and operation of the Proliferated Warfighter Space Architecture (PWSA). SDA's $3B+ Tranche 3 Tracking Layer (TRKT3) will build 70+ satellites to provide global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems. This capability encompasses space-based sensing, as well as algorithms, novel processing schemes, data fusion across sensors and orbital regimes, and tactical data products able to be delivered to the appropriate user.
+
+* **August 2024-June 2026: U.S. Army Space and Missile Defense Command - Missile Defeat Directorate - Physicist**  
+  The U.S. Army Space and Missile Defense Command's Technical Center supports the joint warfighter by providing science, technology, and test and evaluation expertise to enable warfighter dominance today and in the future. It builds future space and missile defense forces for tomorrow by researching, testing and integrating space, missile defense, cyber, directed energy, hypersonic and related technologies for the future.
+
+* **February 2017-August 2024: IERUS Technologies - Phenomenology Group - Physicist & Project Manager**  
+  IERUS is a high-end technology firm leveraging electromagnetic phenomenology, analytical computing, and weapon system engineering to deliver hardware, software, and service solutions to a variety of government and commercial customers. Just a few of my accomplishments at IERUS are summarized below.
+  * Expanded corporate capability by leveraging Ph.D. dissertation expertise to construct a plasma laboratory to investigate RF communications phenomenology for hypersonics vehicles.
+  * Managed and captured projects across multiple government and commercial entities while overseeing technical tasking, reviews, deliverables, and financial reporting
+  * Demonstrated the tactical relevance of integrated weather modeling for air defense by developing and delivering a multithreaded C++ detection-and-tracking software suite that modeled radar/RF and EO/IR signal degradation using real NEXRAD weather data.
+  * Developed and delivered scalable nonlinear multiphysics simulation C++ software using the 3D finite element method to model nonlinear magnetics in three-phase motors with hysteretic materials. This simulation software scaled across laptops, AWS clusters, and HPCs.
+  * Modernized legacy Fortran 66/77 simulation software with updated build tools, compilers, and libraries. These upgrades showed up to a 10x increase in performance.
+
+* **September 2014-June 2017: Auburn University - Facilities Management - Software Developer**  
+  * Developed C# .NET MVC/MS SQL software to calculate campus-wide projected maintenance costs
+  * Built C# .NET Monte-Carlo simulation tool for commercial construction project bidding
+  * Led stakeholder meetings to secure buy-in and incorporate requested features
+
+* **September 2010-May 2017: Auburn University - Department of Physics - Graduate Student**  
+  For my Ph.D. dissertation, I investigated dust grain dynamics in strongly magnetized plasmas, using the g x B drift effect to measure grain charge. My research was funded by the Department of Energy, National Science Foundation, and NASA. Starting from an empty high bay, built the Magnetized Plasma Research Lab (MPRL) device that is now a Department of Energy user facility hosting international researchers
+  * Assembled and maintained vacuum and cryogenic systems -- often machining components by from scratch
+  * Developed and trained others on laser and electro-optical diagnostics for the plasma chamber
+  * Created C/C++ based particle tracking software with POSIX shared memory and OpenGL for real-time particle tracking velocimetry (PTV) measurements
+  * Applied Bayesian statistics-based techniques for integral inversion to obtain ring current distributions during geomagnetic storms in the Earth's Magnetosphere
+  * Member of the Two Wide-Angle Imaging Neutral-Atom Spectrometers (TWINS) satellite image data analysis team
+
 Education
 ======
 * Ph.D. in Physics, Auburn University, 2017
 * B.S. in Physics, Auburn University, 2010
-
-Work experience
-======
-* June 2026-present: Deputy Program Manager - TRKT3
-  * Space Development Agency
-  * Supporting a $3B+ Tranche 3 Tracking Layer for a proliferated, space-based missile-warning and tracking architecture.
-
-* August 2024-June 2026: Physicist, Directed Energy Division
-  * U.S. Army Space and Missile Defense Command
-  * Applied science, technology, test, and evaluation expertise to space, missile defense, directed-energy, and hypersonic capabilities.
-
-* February 2017-August 2024: Physicist & Project Manager, Phenomenology Group
-  * IERUS Technologies Inc.
-  * Managed technical projects and led C++ and Python development for multiphysics, radar/RF, EO/IR, and tracking applications.
-
-* September 2014-June 2017: Software Developer
-  * Auburn University Facilities Management
-  * Developed C# .NET, MVC, and SQL tools for maintenance-cost projection and construction-project bidding.
-
-* September 2010-May 2017: Graduate Student, Department of Physics
-  * Auburn University
-  * Investigated dust-grain dynamics in strongly magnetized plasmas and helped build the Magnetized Plasma Research Lab.
-  
-Skills
-======
-* Program and technical leadership
-* Program management and proposals/business capture
-* Systems engineering and requirements
-* Multiphysics and hypersonic phenomenology modeling
-* Computational physics and algorithm prototyping
-* Radar/RF and EO/IR detection and tracking
-* C++, Python, Fortran, MATLAB
-* C#, .NET, MVC, MS SQL
-* Plasma physics and electromagnetic phenomenology
-* Git, Jira, Confluence, Linux, LaTeX
-
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Projects
-======
-* **Magnetized Plasma Research Lab**, 2012-2017
-  * Auburn University collaborative Department of Energy user facility for strongly magnetized, low-temperature and dusty plasmas.

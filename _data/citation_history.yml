@@ -1,0 +1,43 @@
+source: "https://scholar.google.com/citations?user=ZL5bkLEAAAAJ&hl=en"
+retrieved: "2026-12-23"
+metrics:
+  all:
+    h_index: 9
+    i10_index: 8
+years:
+  - year: 2009
+    citations: 4
+  - year: 2010
+    citations: 2
+  - year: 2011
+    citations: 3
+  - year: 2012
+    citations: 2
+  - year: 2013
+    citations: 1
+  - year: 2014
+    citations: 1
+  - year: 2015
+    citations: 14
+  - year: 2016
+    citations: 13
+  - year: 2017
+    citations: 25
+  - year: 2018
+    citations: 36
+  - year: 2019
+    citations: 50
+  - year: 2020
+    citations: 39
+  - year: 2021
+    citations: 44
+  - year: 2022
+    citations: 22
+  - year: 2023
+    citations: 28
+  - year: 2024
+    citations: 33
+  - year: 2025
+    citations: 35
+  - year: 2026
+    citations: 24
