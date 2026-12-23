@@ -21,7 +21,7 @@ Work Experience
 
 * **February 2017-August 2024: IERUS Technologies - Phenomenology Group - Physicist & Project Manager**  
   IERUS is a high-end technology firm leveraging electromagnetic phenomenology, analytical computing, and weapon system engineering to deliver hardware, software, and service solutions to a variety of government and commercial customers. Just a few of my accomplishments at IERUS are summarized below.
-  * Captured and managed $4M+ in contracts over five years, leading business development and execution teams for multiple software and hardware development efforts.
+  * Captured and managed multiple contracts, leading business development and execution teams for software and hardware development efforts.
   * Expanded corporate capability by leveraging Ph.D. dissertation expertise to construct a plasma laboratory to investigate RF communications phenomenology for hypersonics vehicles.
   * Managed and captured projects across multiple government and commercial entities while overseeing technical tasking, reviews, deliverables, and financial reporting
   * Demonstrated the tactical relevance of integrated weather modeling for air defense by developing and delivering a multithreaded C++ detection-and-tracking software suite that modeled radar/RF and EO/IR signal degradation using real NEXRAD weather data.
