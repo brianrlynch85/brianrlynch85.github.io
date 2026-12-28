@@ -1,7 +1,111 @@
 ---
 title: "Apollo Trajectory Reconstruction"
-excerpt: "... Forthcoming ... "
+excerpt: "A draft Apollo 10 entry-trajectory reconstruction using a rotating-frame model, atmospheric data, and trajectory simulation."
 collection: portfolio
 ---
 
-...
+<p>This presentation develops a first-order model for reconstructing the Apollo 10 atmospheric-entry trajectory. It covers the rotating-frame equations of motion, aerodynamic coefficient projections, numerical integration, historical altitude and bank-angle data, entry-state and vehicle parameters, and simulation results.</p>
+
+<p>Here is a link to my source code that I created for this project: <a href="https://github.com/brianrlynch85/hypersonic_trajectory">hypersonic-trajectory</a>.</p>
+
+<p>The original slides are shown in order below. Select a slide to open its full-size image.</p>
+
+<div class="apollo-slide-deck">
+  <figure>
+    <a href="{{ '/images/apollo-trajectory/slide-01.jpg' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/images/apollo-trajectory/slide-01.jpg' | relative_url }}" width="1600" height="900" alt="Cover slide for Notes on Apollo 10 Trajectory Reconstruction (Draft), by Brian Lynch, with two trajectory plots and a note about AI assistance." fetchpriority="high" decoding="async" />
+    </a>
+    <figcaption>Slide 1 — Notes on Apollo 10 Trajectory Reconstruction</figcaption>
+  </figure>
+
+  <figure>
+    <a href="{{ '/images/apollo-trajectory/slide-02.jpg' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/images/apollo-trajectory/slide-02.jpg' | relative_url }}" width="1600" height="900" alt="Newton's second law in an arbitrary rotating reference frame, including the force equation, definitions of its terms, Coriolis and centrifugal forces, and a frame diagram." loading="lazy" decoding="async" />
+    </a>
+    <figcaption>Slide 2 — Newton’s Second Law</figcaption>
+  </figure>
+
+  <figure>
+    <a href="{{ '/images/apollo-trajectory/slide-03.jpg' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/images/apollo-trajectory/slide-03.jpg' | relative_url }}" width="1600" height="900" alt="Reference-frame simplifications and ECI-to-ECR transformation matrix, with diagrams comparing arbitrary and Earth-centered rotating frames." loading="lazy" decoding="async" />
+    </a>
+    <figcaption>Slide 3 — Simplifying the Reference Frame</figcaption>
+  </figure>
+
+  <figure>
+    <a href="{{ '/images/apollo-trajectory/slide-04.jpg' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/images/apollo-trajectory/slide-04.jpg' | relative_url }}" width="1600" height="900" alt="First-order gliding dynamic model combining gravity, atmospheric drag, Coriolis and centrifugal terms, with an Earth-centered rotating-frame diagram." loading="lazy" decoding="async" />
+    </a>
+    <figcaption>Slide 4 — First-Order Gliding Dynamic Model</figcaption>
+  </figure>
+
+  <figure>
+    <a href="{{ '/images/apollo-trajectory/slide-05.jpg' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/images/apollo-trajectory/slide-05.jpg' | relative_url }}" width="1600" height="900" alt="Aerodynamic coefficient assumptions, including constant coefficients independent of angle of attack and coincident centers of gravity and pressure, alongside a diagram of drag, lift, and side-slip forces." loading="lazy" decoding="async" />
+    </a>
+    <figcaption>Slide 5 — Simplifying Aerodynamic Coefficients</figcaption>
+  </figure>
+
+  <figure>
+    <a href="{{ '/images/apollo-trajectory/slide-06.jpg' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/images/apollo-trajectory/slide-06.jpg' | relative_url }}" width="1600" height="900" alt="First reference-frame projection: equations constructing a velocity-referenced basis from position and velocity vectors, illustrated with a vehicle and coordinate axes." loading="lazy" decoding="async" />
+    </a>
+    <figcaption>Slide 6 — Reference-Frame Projections: Velocity Frame</figcaption>
+  </figure>
+
+  <figure>
+    <a href="{{ '/images/apollo-trajectory/slide-07.jpg' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/images/apollo-trajectory/slide-07.jpg' | relative_url }}" width="1600" height="900" alt="Second reference-frame projection: rotation from the velocity frame to the wind frame by bank angle, defining side-slip, drag, and lift coefficients with a vehicle-axis diagram." loading="lazy" decoding="async" />
+    </a>
+    <figcaption>Slide 7 — Reference-Frame Projections: Wind Frame</figcaption>
+  </figure>
+
+  <figure>
+    <a href="{{ '/images/apollo-trajectory/slide-08.jpg' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/images/apollo-trajectory/slide-08.jpg' | relative_url }}" width="1600" height="900" alt="Equations-of-motion integration workflow using fourth-order Runge–Kutta, with six-state conversion steps and assumptions for gravity, atmosphere, and aerodynamic coefficients." loading="lazy" decoding="async" />
+    </a>
+    <figcaption>Slide 8 — Integrating the Equations of Motion</figcaption>
+  </figure>
+
+  <figure>
+    <a href="{{ '/images/apollo-trajectory/slide-09.jpg' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/images/apollo-trajectory/slide-09.jpg' | relative_url }}" width="1600" height="900" alt="Apollo 10 altitude data, with a historical altitude plot, a table comparing simulation and ground-tracking altitudes, and the assumed 5,000-foot error." loading="lazy" decoding="async" />
+    </a>
+    <figcaption>Slide 9 — Altitude Data</figcaption>
+  </figure>
+
+  <figure>
+    <a href="{{ '/images/apollo-trajectory/slide-10.jpg' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/images/apollo-trajectory/slide-10.jpg' | relative_url }}" width="1600" height="900" alt="Apollo 10 bank-angle data, showing a historical bank-angle plot and a table of actual and simulated bank angles over time." loading="lazy" decoding="async" />
+    </a>
+    <figcaption>Slide 10 — Bank Angle Data</figcaption>
+  </figure>
+
+  <figure>
+    <a href="{{ '/images/apollo-trajectory/slide-11.jpg' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/images/apollo-trajectory/slide-11.jpg' | relative_url }}" width="1600" height="900" alt="Apollo 10 initial-state data, including the entry-interface state, a table of NASA and SI-unit values, coordinate conversion equations, and notes on converting inertial velocity to ECR." loading="lazy" decoding="async" />
+    </a>
+    <figcaption>Slide 11 — Initial State Data</figcaption>
+  </figure>
+
+  <figure>
+    <a href="{{ '/images/apollo-trajectory/slide-12.jpg' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/images/apollo-trajectory/slide-12.jpg' | relative_url }}" width="1600" height="900" alt="Apollo vehicle parameters, with a parameter table and plots of vehicle-reference mass, drag coefficient, side-slip coefficient, and lift coefficient." loading="lazy" decoding="async" />
+    </a>
+    <figcaption>Slide 12 — Vehicle Parameters</figcaption>
+  </figure>
+
+  <figure>
+    <a href="{{ '/images/apollo-trajectory/slide-13.jpg' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/images/apollo-trajectory/slide-13.jpg' | relative_url }}" width="1600" height="900" alt="Trajectory simulation results with six plots and a discussion of captured trajectory dynamics, possible causes of oscillations, model limitations, and future validation." loading="lazy" decoding="async" />
+    </a>
+    <figcaption>Slide 13 — Results</figcaption>
+  </figure>
+
+  <figure>
+    <a href="{{ '/images/apollo-trajectory/slide-14.jpg' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/images/apollo-trajectory/slide-14.jpg' | relative_url }}" width="1600" height="900" alt="References slide citing two 1969 NASA Apollo 10 reports and displaying the GitHub URL for the trajectory source code." loading="lazy" decoding="async" />
+    </a>
+    <figcaption>Slide 14 — References and Source Code</figcaption>
+  </figure>
+</div>
