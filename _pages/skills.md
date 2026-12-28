@@ -21,4 +21,4 @@ Technical Expertise
 - Software development for C++, Python, Fortran, MATLAB, C#
 - Radar/RF and EO/IR propagation, detection, and tracking algorithms for air defense
 - Plasma physics, electromagnetics, and nonlinear magnetics
-- Rapid prototyping, technology demonstration, experimental validation, and technology readiness assessment.
+- Rapid prototyping, technology demonstration, experimental validation, and technology readiness assessment

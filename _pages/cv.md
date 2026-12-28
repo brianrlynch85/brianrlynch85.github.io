@@ -22,10 +22,10 @@ Work Experience
 * **February 2017-August 2024: IERUS Technologies - Phenomenology Group - Physicist & Project Manager**  
   IERUS is a high-end technology firm leveraging electromagnetic phenomenology, analytical computing, and weapon system engineering to deliver hardware, software, and service solutions to a variety of government and commercial customers. Just a few of my accomplishments at IERUS are summarized below.
   * Captured and managed multiple contracts, leading business development and execution teams for software and hardware development efforts while overseeing technical tasking, reviews, deliverables, and financial reporting
-  * Expanded corporate capability by leveraging Ph.D. dissertation expertise to construct a plasma laboratory to investigate RF communications phenomenology for hypersonics vehicles.
-  * Demonstrated the tactical relevance of integrated weather modeling for air defense by developing and delivering a multithreaded C++ detection-and-tracking software suite that modeled radar/RF and EO/IR signal degradation using real NEXRAD weather data.
-  * Developed and delivered scalable nonlinear multiphysics simulation C++ software using the 3D finite element method to model nonlinear magnetics in three-phase motors with hysteretic materials. This simulation software scaled across laptops, AWS clusters, and HPCs.
-  * Modernized legacy Fortran 66/77 simulation software with updated build tools, compilers, and libraries. These upgrades showed up to a 10x increase in performance.
+  * Expanded corporate capability by leveraging Ph.D. dissertation expertise to construct a plasma laboratory to investigate RF communications phenomenology for hypersonics vehicles
+  * Demonstrated the tactical relevance of integrated weather modeling for air defense by developing and delivering a multithreaded C++ detection-and-tracking software suite that modeled radar/RF and EO/IR signal degradation using real NEXRAD weather data
+  * Developed and delivered scalable nonlinear multiphysics simulation C++ software using the 3D finite element method to model nonlinear magnetics in three-phase motors with hysteretic materials. This simulation software scaled across laptops, AWS clusters, and HPCs
+  * Modernized legacy Fortran 66/77 simulation software with updated build tools, compilers, and libraries. These upgrades showed up to a 10x increase in performance
 
 * **September 2014-June 2017: Auburn University - Facilities Management - Software Developer**  
 Auburn University Facilities Management employs more than 450 talented and professional individuals who are responsible for the coordination of construction, maintenance and infrastructure of the AU campus. They have an in-house team of architects, engineers, construction managers, designers, skilled craftsman, and custodial service staff who take great pride in delivering high quality and on-time customer service.
@@ -37,8 +37,6 @@ Auburn University Facilities Management employs more than 450 talented and profe
   * Assembled and maintained vacuum and cryogenic systems -- often machining components by from scratch
   * Developed and trained others on laser and electro-optical diagnostics for the plasma chamber
   * Created C/C++ based particle tracking software with POSIX shared memory and OpenGL for real-time particle tracking velocimetry (PTV) measurements
-  * Applied Bayesian statistics-based techniques for integral inversion to obtain ring current distributions during geomagnetic storms in the Earth's Magnetosphere
-  * Member of the Two Wide-Angle Imaging Neutral-Atom Spectrometers (TWINS) satellite image data analysis team
 
 Education
 ======
