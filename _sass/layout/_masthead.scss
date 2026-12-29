@@ -15,6 +15,17 @@
           animation-delay: 0.15s;
   z-index: 20;
 
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 14px;
+    background: url("/images/site-flow-accent.svg") center / 100% 100% no-repeat;
+    pointer-events: none;
+  }
+
   &::after {
     content: "";
     position: absolute;
@@ -27,7 +38,7 @@
   &__inner-wrap {
     @include container;
     @include clearfix;
-    padding: 0.5em 1em;
+    padding: 1.1em 1em 0.5em;
     font-family: $sans-serif-narrow;
 
     @include breakpoint($x-large) {
@@ -67,15 +78,15 @@
 }
 
 .masthead__menu-item.selected a {
-  color: var(--global-text-color);
+  color: var(--global-link-color);
   font-weight: 700;
-  border-bottom: 2px solid var(--global-text-color);
+  border-bottom: 2px solid var(--global-link-color);
   pointer-events: none; /* Move this here */
   cursor: default; /* Move this here too */
 }
 
 .masthead__menu-item.selected a:hover {
-  color: var(--global-text-color);
-  border-bottom: 2px solid var(--global-text-color);
+  color: var(--global-link-color);
+  border-bottom: 2px solid var(--global-link-color);
   /* No need to repeat pointer-events and cursor here */
 }

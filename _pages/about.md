@@ -7,8 +7,8 @@ redirect_from:
   - /about.html
 ---
 
-I'm a physicist by education and a technology and program leader by profession. My career has taken me from academic research to commercial technology development, defense technology strategy, and large-scale national security programs.
+I'm a physicist by training and a technology and program leader by profession. My career spans academic research, commercial technology development, defense technology strategy, and large-scale national security acquisition programs.
 
-I've spent much of that time working at the intersection of science, engineering, and acquisition — helping turn complex technical ideas into practical capabilities. I enjoy solving difficult problems, bringing technical and organizational perspectives together, and figuring out how to move promising technologies from the lab into the real world.
+My work centers on the intersection of science, engineering, and acquisition—addressing complex technical challenges and translating emerging technologies into practical, operational capabilities. Throughout my career, I've worked across technical and organizational boundaries to advance technology development, inform strategic decisions, and bridge the gap between research and operational implementation.
 
-This site is a collection of my professional experience, technical interests, and projects. The views and opinions expressed on this website are my own and do not represent the views, positions, or policies of the U.S. Government or any of my previous employers.
+This site provides an overview of my professional experience, technical interests, and projects.

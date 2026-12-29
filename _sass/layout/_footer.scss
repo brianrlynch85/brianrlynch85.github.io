@@ -27,13 +27,25 @@
           animation-delay: 0.45s;
   border-top: 1px solid var(--global-dark-border-color);
 
+  &::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 14px;
+    background: url("/images/site-flow-accent.svg") center / 100% 100% no-repeat;
+    transform: rotate(180deg);
+    pointer-events: none;
+  }
+
   footer {
     @include clearfix;
     margin-left: auto;
     margin-right: auto;
     margin-top: 1em;
     max-width: 100%;
-    padding: 0 1em 1em;
+    padding: 0 1em 1.75em;
 
     @include breakpoint($x-large) {
       max-width: $x-large;
@@ -54,6 +66,10 @@
   .far,
   .fal {
     color: var(--global-text-color-light);
+  }
+
+  .page__footer-disclaimer {
+    font-size: 0.8em;
   }
 }
 
