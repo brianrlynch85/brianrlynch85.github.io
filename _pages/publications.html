@@ -27,15 +27,15 @@ author_profile: true
       <line x1="76" y1="94" x2="923" y2="94" />
       <line x1="76" y1="40" x2="923" y2="40" />
     </g>
-    <g fill="currentColor" font-size="15">
+    <g fill="currentColor" font-size="18">
       <text x="66" y="314" text-anchor="end">0</text>
       <text x="66" y="260" text-anchor="end">10</text>
       <text x="66" y="206" text-anchor="end">20</text>
       <text x="66" y="152" text-anchor="end">30</text>
       <text x="66" y="98" text-anchor="end">40</text>
       <text x="66" y="44" text-anchor="end">50</text>
-      <text x="500" y="380" text-anchor="middle" font-size="18">Year</text>
-      <text transform="translate(18 175) rotate(-90)" text-anchor="middle" font-size="18"># Citations</text>
+      <text x="500" y="380" text-anchor="middle" font-size="22">Year</text>
+      <text transform="translate(18 175) rotate(-90)" text-anchor="middle" font-size="22"># Citations</text>
     </g>
     <g fill="#4f81bd">
       {% for point in site.data.citation_history.years %}
@@ -48,7 +48,7 @@ author_profile: true
         </rect>
       {% endfor %}
     </g>
-    <g fill="currentColor" font-size="13">
+    <g fill="currentColor" font-size="16">
       {% for point in site.data.citation_history.years %}
         {% assign index = forloop.index0 | times: 47 %}
         {% assign x = index | plus: 99 %}
